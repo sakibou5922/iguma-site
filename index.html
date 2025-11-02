@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JIGUMA | Pieces to Possibility</title>
+  <meta name="description" content="ジグソーピースのように、断片をつなぎ価値を生む。ミニマル×高級感のウェブデザイン。">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">JIGUMA</a>
+      <nav class="nav">
+        <a href="#works">Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero (左見出し + 右カード) -->
+  <section class="hero hero--split">
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-left reveal" style="--d:0s">
+        <p class="eyebrow">Web限定モデル</p>
+        <h1 class="hero-title">Pieces to<br>Possibility</h1>
+        <p class="hero-sub">
+          ジグソーピースのように、断片をつなぎ価値を生む。<br>
+          ミニマル × 高級感のウェブデザイン。
+        </p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary btn-shine">View Works</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </div>
+
+      <aside class="hero-card reveal" style="--d:.12s">
+        <div class="hero-card__eyebrow">Highlight</div>
+        <div class="hero-card__title">JIGUMA<br>Stainless Touch</div>
+        <a href="#works" class="hero-card__link">カタログを見る</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="section section--works">
+    <div class="container">
+      <h2 class="section-title reveal" style="--d:0s">Works</h2>
+      <p class="section-lead reveal" style="--d:.06s">クール系ギャラリー。ホバーで立体感、クリックで詳細へ（外部リンク想定）。</p>
+
+      <div class="grid">
+        <a class="card reveal" style="--d:.00s" href="#" target="_blank" rel="noopener">
+          <div class="thumb"></div>
+          <div class="card-body">
+            <h3 class="card-title">Minimal Commerce</h3>
+            <p class="card-meta">EC / 2025</p>
+          </div>
+        </a>
+
+        <a class="card reveal" style="--d:.05s" href="#" target="_blank" rel="noopener">
+          <div class="thumb"></div>
+          <div class="card-body">
+            <h3 class="card-title">Architect Studio</h3>
+            <p class="card-meta">Corporate / 2025</p>
+          </div>
+        </a>
+
+        <a class="card reveal" style="--d:.10s" href="#" target="_blank" rel="noopener">
+          <div class="thumb"></div>
+          <div class="card-body">
+            <h3 class="card-title">Creative Agency</h3>
+            <p class="card-meta">Portfolio / 2025</p>
+          </div>
+        </a>
+
+        <a class="card reveal" style="--d:.15s" href="#" target="_blank" rel="noopener">
+          <div class="thumb"></div>
+          <div class="card-body">
+            <h3 class="card-title">F&B Brand</h3>
+            <p class="card-meta">Brand / 2024</p>
+          </div>
+        </a>
+
+        <a class="card reveal" style="--d:.20s" href="#" target="_blank" rel="noopener">
+          <div class="thumb"></div>
+          <div class="card-body">
+            <h3 class="card-title">Fashion Label</h3>
+            <p class="card-meta">Lookbook / 2024</p>
+          </div>
+        </a>
+
+        <a class="card reveal" style="--d:.25s" href="#" target="_blank" rel="noopener">
+          <div class="thumb"></div>
+          <div class="card-body">
+            <h3 class="card-title">SaaS Landing</h3>
+            <p class="card-meta">SaaS / 2024</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div class="reveal" style="--d:0s">
+        <h2 class="section-title">About</h2>
+        <p>
+          代表者：若林晃行<br>
+          ジグソーパズルの“組み”から発想し、シンプルで伸びるUI/UX設計。<br>
+          最小構成から始め、必要な時に必要なだけ拡張する思想。
+        </p>
+      </div>
+
+      <ul class="spec reveal" style="--d:.08s">
+        <li><span>Focus</span> Corporate / Portfolio / LP</li>
+        <li><span>Stack</span> HTML / CSS / 小規模JS</li>
+        <li><span>Policy</span> 軽量・高速・保守性</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title reveal" style="--d:0s; text-align:center;">Contact</h2>
+      <p class="note reveal" style="--d:.06s">案件のご相談はメールでどうぞ。</p>
+      <p class="reveal" style="--d:.10s"><a class="btn btn-primary btn-shine" href="mailto:info@example.com">info@example.com</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <small>© 2025 JIGUMA Inc.</small>
+      <div class="sns">
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tiny JS: Scroll Reveal -->
+  <script>
+    (function () {
+      const items = document.querySelectorAll('.reveal');
+      const io = new IntersectionObserver((ents) => {
+        ents.forEach(ent => {
+          if (ent.isIntersecting) {
+            ent.target.classList.add('in');
+            io.unobserve(ent.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      items.forEach(el => io.observe(el));
+    })();
+  </script>
+</body>
+</html>
